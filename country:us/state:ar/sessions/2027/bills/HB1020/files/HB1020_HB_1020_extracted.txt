@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - HB 1020
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1020
+4
+5 By: Representatives Vaught, Painter
+6 By: Senator Wooldridge
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO CREATE SALES AND USE TAX EXEMPTIONS RELATED
+10 TO AGRICULTURE; TO CREATE A SALES AND USE TAX
+11 EXEMPTION FOR CERTAIN PURCHASES RELATED TO FENCING
+12 MATERIALS; AND FOR OTHER PURPOSES.
+13
+14
+Subtitle
+15
+16 TO CREATE SALES AND USE TAX EXEMPTIONS
+17 RELATED TO AGRICULTURE; AND TO CREATE A
+18 SALES AND USE TAX EXEMPTION FOR CERTAIN
+19 PURCHASES RELATED TO FENCING MATERIALS.
+20
+21
+22 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+23
+24 SECTION 1. Arkansas Code Title 26, Chapter 52, Subchapter 4, is
+25 amended to add an additional section to read as follows:
+26 26-52-460. Certain purchases related to fencing.
+27 The gross receipts or gross proceeds derived from the sale of materials
+28 used to construct fencing for livestock, including without limitation wire,
+29 posts, and electric fence wire, are exempt from the gross receipts tax levied
+30 by this chapter and the compensating use tax levied by the Arkansas
+31 Compensating Tax Act of 1949, § 26-53-101 et seq.
+32
+33 SECTION 2. EFFECTIVE DATE. Section 1 of this act is effective on the
+34 first day of the calendar quarter following the effective date of this act.
+35
+36
+*AHF076*
+12/07/2026 9:18:32 AM AHF076
