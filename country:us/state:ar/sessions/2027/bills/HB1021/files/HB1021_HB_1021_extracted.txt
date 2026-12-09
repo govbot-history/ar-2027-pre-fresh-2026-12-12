@@ -1,0 +1,167 @@
+Title: 
+Official Title: 
+Source: versions - HB 1021
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1021
+4
+5 By: Representative Painter
+6 By: Senator Crowell
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO CREATE THE ARKANSAS MILITARY SKILLS
+10 CREDENTIALING ACT; TO REQUIRE OCCUPATIONAL LICENSING
+11 ENTITIES WITH MINIMUM TRAINING-HOUR REQUIREMENTS TO
+12 PUBLISH STANDARDIZED MILITARY TRAINING CREDIT
+13 SCHEDULES; TO CREDIT MILITARY POLICE TRAINING TOWARD
+14 LAW ENFORCEMENT CERTIFICATION; TO CLARIFY MILITARY
+15 EMERGENCY MEDICAL TECHNICIAN LICENSURE; AND FOR OTHER
+16 PURPOSES.
+17
+18
+Subtitle
+19
+20 TO CREATE THE ARKANSAS MILITARY SKILLS
+21 CREDENTIALING ACT.
+22
+23
+24 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+25
+26 SECTION 1. Title.
+27 This act shall be known and may be cited as the “Arkansas Military
+28 Skills Credentialing Act".
+29
+30 SECTION 2. Arkansas Code Title 12, Chapter 9, Subchapter 1, is amended
+31 to add an additional section to read as follows:
+32 12-9-127. Training credit for military police training.
+33 (a) As used in this section, “military police training” means law
+34 enforcement training received by a member or veteran of the United States
+35 Armed Forces, including the National Guard, as part of a military
+36 occupational specialty substantially dedicated to law enforcement duties,
+*JMB134*
+12/08/2026 11:30:25 AM JMB134
+
+HB1021
+1 including without limitation Military Occupational Specialty 31B, also known
+2 as Military Police, or its equivalent in another branch of the United States
+3 Armed Forces.
+4 (b) The Arkansas Commission on Law Enforcement Standards and Training
+5 shall establish, by rule, a defined amount of training-hour credit toward the
+6 basic police training course for an applicant who presents documentary
+7 evidence of satisfactory completion of military police training, consistent
+8 with the schedule required under § 17-4-111.
+9 (c) In establishing the training-hour credit under subsection (b) of
+10 this section, the commission shall not deny credit solely because the
+11 applicant’s documented military police duties include enforcement of the
+12 Uniform Code of Military Justice if the applicant’s training curriculum also
+13 includes instruction substantially equivalent to state, federal, county, or
+14 municipal criminal, traffic, or highway law enforcement training.
+15 (d) An applicant who receives training-hour credit under this section
+16 shall be required to:
+17 (1) Meet the minimum standards for employment or appointment as
+18 a law enforcement officer established under the laws of this state and rules
+19 of the commission;
+20 (2) Complete the portion of the basic police training course
+21 that is not credited under this section; and
+22 (3) Pass all examinations required by the commission.
+23
+24 SECTION 3. Arkansas Code Title 17, Chapter 4, Subchapter 1, is amended
+25 to add an additional section to read as follows:
+26 17-4-111. Standardized military training credit schedules.
+27 (a) This section shall apply to an occupational licensing entity that
+28 conditions the issuance of an occupational license on the applicant's
+29 completion of a minimum number of hours of apprenticeship, on-the-job
+30 training, classroom training, or clinical or field training, including
+31 without limitation an occupational licensing entity that licenses:
+32 (1) Law enforcement officers;
+33 (2) Emergency medical services personnel;
+34 (3) Electricians, including master, journeyman, residential, air
+35 conditioning, and industrial maintenance electricians;
+36 (4) Plumbers;
+2 12/08/2026 11:30:25 AM JMB134
+
+HB1021
+1 (5) Heating, ventilation, air conditioning, and refrigeration
+2 technicians and contractors;
+3 (6) General or specialty contractors; and
+4 (7) Any other trade or occupation for which this state requires
+5 a minimum number of training-hours as a condition of licensure.
+6 (b) An occupational licensing entity described in subsection (a) of
+7 this section shall establish and publish on its website a standardized
+8 schedule crediting military education, training, or experience that is
+9 substantially equivalent to the training-hour requirement for the applicable
+10 license, using, to the extent applicable:
+11 (1) The United States Department of Labor O*NET Military
+12 Crosswalk Search;
+13 (2) The American Council on Education Military Guide;
+14 (3) The Joint Services Transcript;
+15 (4) The Community College of the Air Force transcript; or
+16 (5) Another recognized crosswalk tool identified by the
+17 occupational licensing entity.
+18 (c) An occupational licensing entity shall not deny credit under this
+19 section solely because the applicant's military duties, training, or
+20 experience includes additional elements not analogous to the licensed
+21 occupation if a substantial portion of the applicant's documented military
+22 duties, training, or experience is analogous to the training-hour requirement
+23 for the applicable license.
+24 (d) This section does not exempt an applicant from:
+25 (1) Any examination required for licensure;
+26 (2) A background check or other character and fitness
+27 requirement; or
+28 (3) A portion of the training-hour requirement that is not
+29 credited under the schedule published under subsection (b) of this section.
+30
+31 SECTION 4. Arkansas Code § 20-13-209(6)(B), concerning the powers and
+32 duties of the Department of Health in issuing and renewing licenses to
+33 provide emergency medical services, is amended to read as follows:
+34 (B) After July 24, 2019 Except as provided in § 20-13-214,
+35 an applicant seeking initial licensure or renewal of licensure shall be
+36 certified by the National Registry of Emergency Medical Technicians for the
+3 12/08/2026 11:30:25 AM JMB134
+
+HB1021
+1 particular emergency medical services personnel license that the applicant is
+2 applying for on the state level.
+3
+4 SECTION 5. Arkansas Code § 20-13-214, concerning military emergency
+5 medical personnel, is amended to add additional subdivisions to read as
+6 follows:
+7 (c) This section shall apply regardless of whether the applicant is
+8 currently serving, has returned from active duty, or received the emergency
+9 medical training described in subsection (a) of this section while serving in
+10 the National Guard or a reserve component of the United States Armed Forces,
+11 including training received during initial entry training or another period
+12 of federal active duty for training.
+13 (d) Notwithstanding § 20-13-209(6)(B), the department shall grant
+14 licensure under this section without regard to whether the applicant holds a
+15 current National Registry of Emergency Medical Technicians certification if
+16 the applicant presents proof from the military of the emergency medical
+17 training required under subsection (a) of this section.
+18 (e) As used in this section, "emergency medical training” includes
+19 without limitation training as a 68W Health Care Specialist, also known as a
+20 Combat Medic, a United States Navy Hospital Corpsman, or a United States Air
+21 Force 4N0X1 Aerospace Medical Service technician.
+22
+23 SECTION 6. DO NOT CODIFY. TEMPORARY LANGUAGE. Implementation of
+24 schedule.
+25 An occupational licensing entity required to establish and publish a
+26 standardized schedule under Section 3 of this act shall publish the initial
+27 schedule no later than one hundred eighty (180) days after the effective date
+28 of this act.
+29
+30
+31
+32
+33
+34
+35
+36
+4 12/08/2026 11:30:25 AM JMB134
