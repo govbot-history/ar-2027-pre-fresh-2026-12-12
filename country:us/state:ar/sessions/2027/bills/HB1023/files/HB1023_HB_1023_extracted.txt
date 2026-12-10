@@ -1,0 +1,89 @@
+Title: 
+Official Title: 
+Source: versions - HB 1023
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1023
+4
+5 By: Representative C. Fite
+6 By: Senator J. Petty
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO REQUIRE SECURE STORAGE AT THE STATE CAPITOL
+10 BUILDING AND MULTI-AGENCY COMPLEX BUILDING FOR
+11 PERSONS PROHIBITED FROM CARRYING A FIREARM INTO THOSE
+12 BUILDINGS; AND FOR OTHER PURPOSES.
+13
+14
+Subtitle
+15
+16 TO REQUIRE SECURE STORAGE AT THE STATE
+17 CAPITOL BUILDING AND MULTI-AGENCY
+18 COMPLEX BUILDING FOR PERSONS PROHIBITED
+19 FROM CARRYING A FIREARM INTO THOSE
+20 BUILDINGS.
+21
+22
+23 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+24
+25 SECTION 1. Arkansas Code § 5-73-122, concerning carrying a firearm in
+26 publicly owned buildings or facilities, is amended to add an additional
+27 subsection to read as follows:
+28 (f)(1) The Secretary of State shall provide secure firearm storage at
+29 the State Capitol Building and the Multi-Agency Complex building for a person
+30 who may lawfully possess a firearm but is prohibited from carrying or
+31 possessing the firearm inside the State Capitol Building or the Multi-Agency
+32 Complex building.
+33 (2) The storage shall:
+34 (A) Be located at or near a public entrance of the State
+35 Capitol Building and the Multi-Agency Complex building;
+36 (B) Be accessible during normal operating hours and
+*CEB114*
+12/10/2026 10:19:27 AM CEB114
+
+HB1023
+1 official extended hours;
+2 (C) Prevent unauthorized access;
+3 (D) Allow the person who deposits a firearm exclusive
+4 control of access to the firearm; and
+5 (E) Safely store the firearm until retrieval.
+6 (3) A person who deposits a firearm in the storage provided by
+7 the Secretary of State retains ownership of the firearm and any accompanying
+8 ammunition.
+9 (4) The firearm shall be returned to the person who deposited
+10 the firearm upon request if the person is legally entitled to possess it.
+11 (5) A storage fee may not be charged.
+12 (6) The state shall protect the confidentiality of each person
+13 who deposits a firearm in the storage provided by the Secretary of State.
+14 (7) This subsection does not:
+15 (A) Create a criminal offense for lawful possession;
+16 (B) Require use of the facility as a condition of
+17 exercising another right or privilege;
+18 (C) Authorize seizure, forfeiture, or permanent retention
+19 of a lawfully deposited firearm; or
+20 (D) Impair any right protected by the Arkansas
+21 Constitution or the United States Constitution.
+22 (8) The Secretary of State shall establish procedures for
+23 accepting, storing, and returning firearms at the State Capitol Building and
+24 the Multi-Agency Complex building.
+25 (9) The state shall exercise reasonable care while storing a
+26 firearm.
+27 (10) State Capitol Police may access a stored firearm only as
+28 reasonably necessary to secure it, address an emergency, comply with a court
+29 order, or return it to the lawful possessor.
+30 (11) The Secretary of State may promulgate rules to implement
+31 this subsection, consistent with this subsection and constitutional rights.
+32
+33 SECTION 2. DO NOT CODIFY. Severability.
+34 If any provision or application of this act is held invalid, the
+35 remaining provisions and applications remain effective.
+36
+2 12/10/2026 10:19:27 AM CEB114
